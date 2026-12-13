@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fitness World | Gym in Thulo Bharyang, Kathmandu</title>
+  <meta name="description" content="Fitness World, Shanti Chowk, Thulo Bharyang, Kathmandu. Train with purpose.">
+  <meta name="theme-color" content="#090909">
+  <link rel="canonical" href="https://www.example.com/">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Fitness World | Gym in Thulo Bharyang, Kathmandu">
+  <meta property="og:description" content="Train with purpose at Fitness World, Kathmandu.">
+  <meta property="og:image" content="assets/img/gym-interior.png">
+  <meta property="og:locale" content="en_NP">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preload" href="fonts/space-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/img/gym-interior.webp" as="image" fetchpriority="high">
+  <link rel="stylesheet" href="css/styles.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HealthClub",
+    "name": "Fitness World",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Shanti Chowk",
+      "addressLocality": "Thulo Bharyang",
+      "addressRegion": "Kathmandu",
+      "addressCountry": "NP"
+    }
+  }
+  </script>
+</head>
+<body class="is-loading">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Loader -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__inner">
+      <div class="loader__brand"><span>FITNESS</span><span>WORLD</span></div>
+      <div class="loader__bar"><i></i></div>
+      <div class="loader__count"><span id="loaderCount">0</span>%</div>
+    </div>
+  </div>
+
+  <div class="progress" id="progress" aria-hidden="true"></div>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="header__inner container">
+      <a href="#home" class="logo" aria-label="Fitness World — home">
+        <svg class="logo__mark" viewBox="0 0 64 64" aria-hidden="true"><path d="M14 22v20M20 17v30M44 17v30M50 22v20M20 32h24" stroke="currentColor" stroke-width="5" stroke-linecap="round" fill="none"/></svg>
+        <span class="logo__text">FITNESS<b>WORLD</b></span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <ul class="nav__list">
+          <li><a href="#home" data-nav>Home</a></li>
+          <li><a href="#about" data-nav>About</a></li>
+          <li><a href="#facilities" data-nav>Facilities</a></li>
+          <li><a href="#training" data-nav>Training</a></li>
+          <li><a href="#membership" data-nav>Membership</a></li>
+          <li><a href="#gallery" data-nav>Gallery</a></li>
+          <li><a href="#contact" data-nav>Contact</a></li>
+        </ul>
+      </nav>
+      <a href="#contact" class="btn btn--accent btn--sm header__cta"><span>JOIN NOW</span></a>
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Fullscreen mobile menu -->
+  <div class="menu" id="menu" aria-hidden="true">
+    <nav aria-label="Mobile">
+      <ul class="menu__list">
+        <li><a href="#home" data-menu-link><span>01</span>Home</a></li>
+        <li><a href="#about" data-menu-link><span>02</span>About</a></li>
+        <li><a href="#facilities" data-menu-link><span>03</span>Facilities</a></li>
+        <li><a href="#training" data-menu-link><span>04</span>Training</a></li>
+        <li><a href="#membership" data-menu-link><span>05</span>Membership</a></li>
+        <li><a href="#gallery" data-menu-link><span>06</span>Gallery</a></li>
+        <li><a href="#contact" data-menu-link><span>07</span>Contact</a></li>
+      </ul>
+    </nav>
+    <div class="menu__foot">
+      <a href="#contact" class="btn btn--accent btn--block" data-menu-link><span>JOIN NOW</span></a>
+      <p>Shanti Chowk, Thulo Bharyang, Kathmandu, Nepal</p>
+    </div>
+  </div>
+
+  <main id="main">
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero__media" data-parallax="0.15">
+        <img src="assets/img/gym-interior.webp" width="768" height="1035" alt="Gym interior with strength and cardio equipment" fetchpriority="high">
+      </div>
+      <div class="hero__overlay"></div>
+      <div class="container hero__content">
+        <p class="eyebrow hero__eyebrow"><span class="dot"></span> Thulo Bharyang · Kathmandu</p>
+        <h1 class="hero__title" aria-label="Built for strength.">
+          <span class="line"><span class="line__in">BUILT FOR</span></span>
+          <span class="line"><span class="line__in"><em>STRENGTH.</em></span></span>
+        </h1>
+        <p class="hero__copy">Train with purpose. Build strength.</p>
+        <div class="hero__actions">
+          <a href="#contact" class="btn btn--accent"><span>JOIN NOW</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a href="#facilities" class="btn btn--ghost"><span>VIEW FACILITIES</span></a>
+        </div>
+      </div>
+      <a href="#about" class="scroll-cue" aria-label="Scroll to About"><span>SCROLL</span><i></i></a>
+    </section>
+
+    <!-- MARQUEE (decorative) -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>STRENGTH</span><span>DISCIPLINE</span><span>CONFIDENCE</span><span>PERFORMANCE</span><span>TRANSFORMATION</span>
+        <span>STRENGTH</span><span>DISCIPLINE</span><span>CONFIDENCE</span><span>PERFORMANCE</span><span>TRANSFORMATION</span>
+      </div>
+    </div>
+
+    <!-- ABOUT -->
+    <section class="section about" id="about">
+      <div class="container about__grid">
+        <div class="about__media reveal-img">
+          <img src="assets/img/aboutus.webp" width="1200" height="1800" loading="lazy" decoding="async" alt="Athlete training on a pull-up machine in a gym" data-parallax-img>
+          <div class="about__badge">
+            <strong data-countup="4.0" data-decimals="1">4.0</strong>
+            <span>Google rating</span>
+          </div>
+        </div>
+        <div class="about__text">
+          <p class="eyebrow" data-reveal><span class="dot"></span> About us</p>
+          <h2 class="h2" data-split>MORE THAN A GYM. YOUR NEXT CHAPTER.</h2>
+          <p class="lead" data-reveal>Your local gym in Thulo Bharyang. Train at your pace.</p>
+          <ul class="ticks" data-reveal>
+            <li>Focused training</li>
+            <li>Shanti Chowk, Thulo Bharyang</li>
+            <li>All fitness levels</li>
+          </ul>
+          <a href="#contact" class="link-arrow" data-reveal>Membership info <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FACILITIES -->
+    <section class="section section--alt" id="facilities">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow" data-reveal><span class="dot"></span> Facilities</p>
+          <h2 class="h2" data-split>THE TRAINING FLOOR.</h2>
+          <p class="note" data-reveal>Equipment availability varies. Ask us.</p>
+        </div>
+        <div class="cards cards--fac">
+          <article class="card card--tall reveal-img">
+            <img src="assets/img/strength.webp" width="1080" height="1341" loading="lazy" decoding="async" alt="Athlete flexing beside gym equipment">
+            <div class="card__body"><h3>Strength Training</h3><p>Build strength with progressive lifting.</p></div>
+          </article>
+          <article class="card reveal-img">
+            <img src="assets/img/cardioequipment.webp" width="736" height="981" loading="lazy" decoding="async" alt="Athlete running on a treadmill">
+            <div class="card__body"><h3>Cardio Equipment</h3><p>Build stamina and endurance.</p></div>
+          </article>
+          <article class="card reveal-img">
+            <img src="assets/img/freeweights.webp" width="736" height="913" loading="lazy" decoding="async" alt="Dumbbells on a gym floor">
+            <div class="card__body"><h3>Free Weights</h3><p>Dumbbells, barbells and classic lifts.</p></div>
+          </article>
+          <article class="card reveal-img">
+            <img src="assets/img/functionaltraning.webp" width="735" height="919" loading="lazy" decoding="async" alt="Athlete pushing a training tire during functional exercise">
+            <div class="card__body"><h3>Functional Training</h3><p>Train movement, strength and balance.</p></div>
+          </article>
+          <article class="card reveal-img">
+            <img src="assets/img/workoutspace.webp" width="736" height="1308" loading="lazy" decoding="async" alt="Gym workout floor with strength and cardio equipment">
+            <div class="card__body"><h3>Workout Space</h3><p>Room to train and focus.</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRAINING -->
+    <section class="section" id="training">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow" data-reveal><span class="dot"></span> Training &amp; programs</p>
+          <h2 class="h2" data-split>PICK YOUR PATH.</h2>
+          <p class="note" data-reveal>Ask us which programs are available.</p>
+        </div>
+        <ul class="paths">
+          <li class="path" data-reveal>
+            <button class="path__btn" aria-expanded="false">
+              <span class="path__no">01</span><span class="path__name">Strength Training</span><span class="path__plus" aria-hidden="true"></span>
+            </button>
+            <div class="path__panel"><p>Build strength with progressive lifting.</p><a href="#contact" data-interest="Strength Training" class="link-arrow">Enquire <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+          </li>
+          <li class="path" data-reveal>
+            <button class="path__btn" aria-expanded="false">
+              <span class="path__no">02</span><span class="path__name">Weight Management</span><span class="path__plus" aria-hidden="true"></span>
+            </button>
+            <div class="path__panel"><p>Training to support a healthy weight.</p><a href="#contact" data-interest="Weight Management" class="link-arrow">Enquire <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+          </li>
+          <li class="path" data-reveal>
+            <button class="path__btn" aria-expanded="false">
+              <span class="path__no">03</span><span class="path__name">Muscle Building</span><span class="path__plus" aria-hidden="true"></span>
+            </button>
+            <div class="path__panel"><p>Focused training for muscle growth.</p><a href="#contact" data-interest="Muscle Building" class="link-arrow">Enquire <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+          </li>
+          <li class="path" data-reveal>
+            <button class="path__btn" aria-expanded="false">
+              <span class="path__no">04</span><span class="path__name">General Fitness</span><span class="path__plus" aria-hidden="true"></span>
+            </button>
+            <div class="path__panel"><p>Build stamina and everyday energy.</p><a href="#contact" data-interest="General Fitness" class="link-arrow">Enquire <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+          </li>
+          <li class="path" data-reveal>
+            <button class="path__btn" aria-expanded="false">
+              <span class="path__no">05</span><span class="path__name">Personal Training</span><span class="path__plus" aria-hidden="true"></span>
+            </button>
+            <div class="path__panel"><p>One-to-one coaching, subject to availability.</p><a href="#contact" data-interest="Personal Training" class="link-arrow">Enquire <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- WHY -->
+    <section class="section section--alt why" id="why">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow" data-reveal><span class="dot"></span> Why Fitness World</p>
+          <h2 class="h2" data-split>TRAIN WHERE IT COUNTS.</h2>
+        </div>
+        <div class="why__grid">
+          <div class="why__item" data-reveal><span>01</span><h3>Dedicated training environment</h3><p>A focused place to train.</p></div>
+          <div class="why__item" data-reveal><span>02</span><h3>Fitness-focused atmosphere</h3><p>Train with motivated people.</p></div>
+          <div class="why__item" data-reveal><span>03</span><h3>Convenient local location</h3><p>Shanti Chowk, close to home.</p></div>
+          <div class="why__item" data-reveal><span>04</span><h3>Equipment &amp; training options</h3><p>Ask about available equipment.</p></div>
+          <div class="why__item" data-reveal><span>05</span><h3>A community that motivates</h3><p>Progress is better together.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MEMBERSHIP -->
+    <section class="section membership" id="membership">
+      <div class="container">
+        <div class="section__head section__head--center">
+          <p class="eyebrow" data-reveal><span class="dot"></span> Membership</p>
+          <h2 class="h2" data-split>YOUR GOALS. YOUR MEMBERSHIP.</h2>
+          <p class="note" data-reveal>Ask us about current prices.</p>
+        </div>
+        <div class="plans">
+          <article class="plan" data-reveal>
+            <p class="plan__label">Option 01</p>
+            <h3>Monthly Membership</h3>
+            <p class="plan__price">Contact for Pricing</p>
+            <p class="plan__desc">Ask about monthly access.</p>
+            <button class="btn btn--ghost btn--block" data-wa data-wa-text="Hi Fitness World, I'd like pricing for the Monthly Membership."><span>ASK ON WHATSAPP</span></button>
+            <a href="#contact" class="plan__alt" data-interest="Monthly Membership">Enquire</a>
+          </article>
+          <article class="plan plan--featured" data-reveal>
+            <p class="plan__label">Most asked</p>
+            <h3>Membership Options</h3>
+            <p class="plan__price">Enquire Now</p>
+            <p class="plan__desc">Find a plan for your goals.</p>
+            <button class="btn btn--accent btn--block" data-wa data-wa-text="Hi Fitness World, I'd like to know about your membership options."><span>ENQUIRE ON WHATSAPP</span></button>
+            <a href="#contact" class="plan__alt" data-interest="Membership Options">Enquire</a>
+          </article>
+          <article class="plan" data-reveal>
+            <p class="plan__label">Option 03</p>
+            <h3>Personal Training</h3>
+            <p class="plan__price">Confirm Availability</p>
+            <p class="plan__desc">Ask about one-to-one coaching.</p>
+            <button class="btn btn--ghost btn--block" data-wa data-wa-text="Hi Fitness World, is Personal Training available? I'd like details."><span>ASK ON WHATSAPP</span></button>
+            <a href="#contact" class="plan__alt" data-interest="Personal Training">Enquire</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="section section--alt" id="gallery">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow" data-reveal><span class="dot"></span> Gallery</p>
+          <h2 class="h2" data-split>INSIDE THE GRIND.</h2>
+        </div>
+        <div class="gallery" id="gallery-grid">
+          <button class="gal gal--a reveal-img" data-lightbox="0"><img src="assets/img/gym-interior.webp" width="768" height="1035" loading="lazy" decoding="async" alt="Gym interior with strength and cardio equipment"><span>Gym interior</span></button>
+          <button class="gal gal--b reveal-img" data-lightbox="1"><img src="assets/img/training-environment.webp" width="768" height="959" loading="lazy" decoding="async" alt="Group training session in a gym"><span>Training environment</span></button>
+          <button class="gal gal--c reveal-img" data-lightbox="2"><img src="assets/img/gym-equipment.webp" width="736" height="736" loading="lazy" decoding="async" alt="Dumbbells and weight machines in a gym"><span>Equipment</span></button>
+          <button class="gal gal--d reveal-img" data-lightbox="3"><img src="assets/img/workout-moment.webp" width="768" height="768" loading="lazy" decoding="async" alt="Gym members encouraging each other during a workout"><span>Workout moments</span></button>
+          <button class="gal gal--e reveal-img" data-lightbox="4"><img src="assets/img/cardio-equipment.webp" width="735" height="1057" loading="lazy" decoding="async" alt="Cardio area with treadmills and exercise bikes"><span>Cardio</span></button>
+          <button class="gal gal--f reveal-img" data-lightbox="5"><img src="assets/img/fitness-lifestyle.webp" width="736" height="973" loading="lazy" decoding="async" alt="People working out together in a busy gym"><span>Fitness lifestyle</span></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="section reviews" id="reviews">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow" data-reveal><span class="dot"></span> Reviews</p>
+          <h2 class="h2" data-split>WHAT MEMBERS SAY.</h2>
+        </div>
+        <div class="reviews__top" data-reveal>
+          <div class="rating"><strong>4.0</strong><span class="stars" aria-hidden="true"></span></div>
+          <p>Google rating.</p>
+        </div>
+        <div class="reviews__list" id="reviewsList">
+          <article class="review review--empty" data-reveal>
+            <p>Member reviews coming soon.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- LOCATION -->
+    <section class="section section--alt location" id="location">
+      <div class="container location__grid">
+        <div class="location__text">
+          <p class="eyebrow" data-reveal><span class="dot"></span> Find us</p>
+          <h2 class="h2" data-split>SHANTI CHOWK.</h2>
+          <address class="address" data-reveal>
+            <strong>Fitness World</strong><br>
+            Shanti Chowk, Thulo Bharyang, Kathmandu, Nepal.
+          </address>
+          <ul class="contact-list" data-reveal>
+            <li data-contact="phone" hidden><span>Phone</span><a href="#" id="phoneLink"></a></li>
+            <li data-contact="email" hidden><span>Email</span><a href="#" id="emailLink"></a></li>
+            <li data-contact="hours" hidden><span>Hours</span><b id="hoursText"></b></li>
+          </ul>
+          <div class="location__actions" data-reveal>
+            <a href="#" class="btn btn--accent" id="directionsBtn" target="_blank" rel="noopener"><span>GET DIRECTIONS</span></a>
+            <button class="btn btn--ghost" data-wa data-wa-text="Hi Fitness World, I have a question."><span>WHATSAPP US</span></button>
+          </div>
+        </div>
+        <div class="location__map reveal-img" id="mapWrap">
+          <iframe id="mapFrame" title="Fitness World location on Google Maps" loading="lazy" referrerpolicy="no-referrer-when-downgrade" hidden></iframe>
+          <div class="map-empty" id="mapEmpty">
+            <p>Map unavailable.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact">
+      <div class="container contact__grid">
+        <div class="contact__text">
+          <p class="eyebrow" data-reveal><span class="dot"></span> Enquiry</p>
+          <h2 class="h2" data-split>READY TO START?</h2>
+          <p class="lead" data-reveal>Let's get you started.</p>
+        </div>
+        <form class="form" id="enquiryForm" novalidate data-reveal>
+          <div class="field">
+            <label for="fName">Full name</label>
+            <input id="fName" name="name" type="text" autocomplete="name" required>
+            <small class="err" data-err="name"></small>
+          </div>
+          <div class="field">
+            <label for="fPhone">Phone number</label>
+            <input id="fPhone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required>
+            <small class="err" data-err="phone"></small>
+          </div>
+          <div class="field">
+            <label for="fInterest">Interested in</label>
+            <select id="fInterest" name="interest" required>
+              <option value="">Select an option</option>
+              <option>Monthly Membership</option>
+              <option>Membership Options</option>
+              <option>Strength Training</option>
+              <option>Weight Management</option>
+              <option>Muscle Building</option>
+              <option>General Fitness</option>
+              <option>Personal Training</option>
+            </select>
+            <small class="err" data-err="interest"></small>
+          </div>
+          <div class="field">
+            <label for="fMsg">Message <em>(optional)</em></label>
+            <textarea id="fMsg" name="message" rows="4"></textarea>
+          </div>
+          <div class="form__actions">
+            <button type="submit" class="btn btn--accent"><span>SUBMIT ENQUIRY</span></button>
+            <button type="button" class="btn btn--ghost" id="waEnquiry"><span>WHATSAPP ENQUIRY</span></button>
+          </div>
+          <p class="form__status" id="formStatus" role="status" aria-live="polite"></p>
+          <p class="form__hint">Opens WhatsApp with your enquiry.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a href="#home" class="logo"><svg class="logo__mark" viewBox="0 0 64 64" aria-hidden="true"><path d="M14 22v20M20 17v30M44 17v30M50 22v20M20 32h24" stroke="currentColor" stroke-width="5" stroke-linecap="round" fill="none"/></svg><span class="logo__text">FITNESS<b>WORLD</b></span></a>
+        <p>Train with purpose.</p>
+      </div>
+      <nav class="footer__nav" aria-label="Footer">
+        <h3>Explore</h3>
+        <a href="#about">About</a><a href="#facilities">Facilities</a><a href="#training">Training</a><a href="#membership">Membership</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a>
+      </nav>
+      <div class="footer__contact">
+        <h3>Visit</h3>
+        <p>Shanti Chowk,<br>Thulo Bharyang, Kathmandu, Nepal</p>
+        <p id="footPhone" hidden></p>
+        <ul class="social" id="social"></ul>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <p>© <span id="year">2026</span> Fitness World. All rights reserved.</p>
+      <button class="to-top" id="toTop" aria-label="Back to top">Back to top ↑</button>
+    </div>
+  </footer>
+
+  <!-- Floating mobile CTA -->
+  <button class="fab" id="fab" data-wa data-wa-text="Hi Fitness World, I'd like to ask about membership."><span>WHATSAPP</span></button>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" hidden>
+    <button class="lightbox__close" id="lbClose" aria-label="Close">✕</button>
+    <button class="lightbox__nav lightbox__nav--prev" id="lbPrev" aria-label="Previous image">←</button>
+    <figure class="lightbox__fig"><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure>
+    <button class="lightbox__nav lightbox__nav--next" id="lbNext" aria-label="Next image">→</button>
+  </div>
+
+  <script src="vendor/gsap.min.js"></script>
+  <script src="vendor/ScrollTrigger.min.js"></script>
+  <script src="vendor/lenis.min.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
