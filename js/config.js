@@ -9,11 +9,11 @@ window.SITE_CONFIG = {
   address: "Shanti Chowk, Thulo Bharyang, Kathmandu, Nepal",
 
   // WhatsApp number in international format, digits only. Example: "97798XXXXXXXX"
-  whatsappNumber: "",
+  whatsappNumber: "9779841414649",
 
   // Phone number shown in the contact section / footer. Example: "+977 98XXXXXXXX"
-  phoneDisplay: "",
-  phoneHref: "", // Example: "+97798XXXXXXXX"
+  phoneDisplay: "+977 984-1414649",
+  phoneHref: "+9779841414649",
 
   email: "",
 
